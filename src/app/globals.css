@@ -1,5 +1,5 @@
-@import 'tailwindcss';
-@import 'tw-animate-css';
+@import "tailwindcss";
+@import "tw-animate-css";
 
 /* Tailwind v4 does not support @plugin "tailwindcss-animate" natively like this yet without PostCSS setup. Let's rely on standard tailwind imports and class mapping or wait for the community v4 plugin */
 
@@ -46,153 +46,153 @@
 }
 
 :root {
-  /* Norse Mythology Dark - Default */
-  --background: hsl(235, 52%, 10%); /* #141832 Deep Space Navy */
-  --foreground: hsl(0, 0%, 100%);
-  --card: hsl(230, 40%, 12%);
-  --card-foreground: hsl(0, 0%, 100%);
-  --popover: hsl(230, 40%, 12%);
-  --popover-foreground: hsl(0, 0%, 100%);
-  --primary: hsl(45, 65%, 55%); /* #D4B857 Celestial Gold */
-  --primary-foreground: hsl(235, 52%, 10%);
-  --secondary: hsl(270, 38%, 50%); /* #7F50B3 Mystical Purple */
-  --secondary-foreground: hsl(0, 0%, 100%);
-  --muted: hsl(230, 15%, 20%);
-  --muted-foreground: hsl(220, 10%, 65%);
-  --accent: hsl(220, 40%, 55%); /* #5579B3 Cosmic Blue */
-  --accent-foreground: hsl(0, 0%, 100%);
-  --destructive: hsl(0, 70%, 50%);
-  --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(230, 20%, 22%);
-  --input: hsl(230, 20%, 22%);
-  --ring: hsl(45, 65%, 55%);
-  --radius: 0.75rem;
+	/* Norse Mythology Dark - Default */
+	--background: hsl(235, 52%, 10%); /* #141832 Deep Space Navy */
+	--foreground: hsl(0, 0%, 100%);
+	--card: hsl(230, 40%, 12%);
+	--card-foreground: hsl(0, 0%, 100%);
+	--popover: hsl(230, 40%, 12%);
+	--popover-foreground: hsl(0, 0%, 100%);
+	--primary: hsl(45, 65%, 55%); /* #D4B857 Celestial Gold */
+	--primary-foreground: hsl(235, 52%, 10%);
+	--secondary: hsl(270, 38%, 50%); /* #7F50B3 Mystical Purple */
+	--secondary-foreground: hsl(0, 0%, 100%);
+	--muted: hsl(230, 15%, 20%);
+	--muted-foreground: hsl(220, 10%, 65%);
+	--accent: hsl(220, 40%, 55%); /* #5579B3 Cosmic Blue */
+	--accent-foreground: hsl(0, 0%, 100%);
+	--destructive: hsl(0, 70%, 50%);
+	--destructive-foreground: hsl(0, 0%, 100%);
+	--border: hsl(230, 20%, 22%);
+	--input: hsl(230, 20%, 22%);
+	--ring: hsl(45, 65%, 55%);
+	--radius: 0.75rem;
 
-  --sidebar: hsl(230, 45%, 13%);
-  --sidebar-foreground: hsl(0, 0%, 100%);
-  --sidebar-primary: hsl(45, 65%, 55%);
-  --sidebar-primary-foreground: hsl(235, 52%, 10%);
-  --sidebar-accent: hsl(230, 30%, 18%);
-  --sidebar-accent-foreground: hsl(0, 0%, 100%);
-  --sidebar-border: hsl(230, 20%, 22%);
-  --sidebar-ring: hsl(45, 65%, 55%);
+	--sidebar: hsl(230, 45%, 13%);
+	--sidebar-foreground: hsl(0, 0%, 100%);
+	--sidebar-primary: hsl(45, 65%, 55%);
+	--sidebar-primary-foreground: hsl(235, 52%, 10%);
+	--sidebar-accent: hsl(230, 30%, 18%);
+	--sidebar-accent-foreground: hsl(0, 0%, 100%);
+	--sidebar-border: hsl(230, 20%, 22%);
+	--sidebar-ring: hsl(45, 65%, 55%);
 }
 
 .dark {
-  /* Ensure consistent dark mode just in case */
-  --background: hsl(235, 52%, 10%);
-  --foreground: hsl(0, 0%, 100%);
-  --card: hsl(230, 40%, 12%);
-  --card-foreground: hsl(0, 0%, 100%);
-  --popover: hsl(230, 40%, 12%);
-  --popover-foreground: hsl(0, 0%, 100%);
-  --primary: hsl(45, 65%, 55%);
-  --primary-foreground: hsl(235, 52%, 10%);
-  --secondary: hsl(270, 38%, 50%);
-  --secondary-foreground: hsl(0, 0%, 100%);
-  --muted: hsl(230, 15%, 20%);
-  --muted-foreground: hsl(220, 10%, 65%);
-  --accent: hsl(220, 40%, 55%);
-  --accent-foreground: hsl(0, 0%, 100%);
-  --destructive: hsl(0, 70%, 50%);
-  --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(230, 20%, 22%);
-  --input: hsl(230, 20%, 22%);
-  --ring: hsl(45, 65%, 55%);
+	/* Ensure consistent dark mode just in case */
+	--background: hsl(235, 52%, 10%);
+	--foreground: hsl(0, 0%, 100%);
+	--card: hsl(230, 40%, 12%);
+	--card-foreground: hsl(0, 0%, 100%);
+	--popover: hsl(230, 40%, 12%);
+	--popover-foreground: hsl(0, 0%, 100%);
+	--primary: hsl(45, 65%, 55%);
+	--primary-foreground: hsl(235, 52%, 10%);
+	--secondary: hsl(270, 38%, 50%);
+	--secondary-foreground: hsl(0, 0%, 100%);
+	--muted: hsl(230, 15%, 20%);
+	--muted-foreground: hsl(220, 10%, 65%);
+	--accent: hsl(220, 40%, 55%);
+	--accent-foreground: hsl(0, 0%, 100%);
+	--destructive: hsl(0, 70%, 50%);
+	--destructive-foreground: hsl(0, 0%, 100%);
+	--border: hsl(230, 20%, 22%);
+	--input: hsl(230, 20%, 22%);
+	--ring: hsl(45, 65%, 55%);
 }
 
 @layer base {
-  * {
-    @apply border-border;
-  }
-  body {
-    @apply bg-background text-foreground font-sans antialiased;
-    /* Prevent fast scrolling issues on mobile */
-    overscroll-behavior-y: none;
-  }
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    @apply font-serif;
-  }
+	* {
+		@apply border-border;
+	}
+	body {
+		@apply bg-background text-foreground font-sans antialiased;
+		/* Prevent fast scrolling issues on mobile */
+		overscroll-behavior-y: none;
+	}
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		@apply font-serif;
+	}
 }
 
 @layer utilities {
-  .glass-card {
-    background: rgba(21, 28, 46, 0.6);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(212, 184, 87, 0.15);
-  }
+	.glass-card {
+		background: rgba(21, 28, 46, 0.6);
+		backdrop-filter: blur(16px);
+		-webkit-backdrop-filter: blur(16px);
+		border: 1px solid rgba(212, 184, 87, 0.15);
+	}
 
-  .glass {
-    background: rgba(36, 41, 56, 0.4);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-  }
+	.glass {
+		background: rgba(36, 41, 56, 0.4);
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
+	}
 
-  .glow-gold {
-    box-shadow: 0 0 20px -3px rgba(212, 184, 87, 0.4);
-  }
+	.glow-gold {
+		box-shadow: 0 0 20px -3px rgba(212, 184, 87, 0.4);
+	}
 
-  .glow-purple {
-    box-shadow: 0 0 20px -3px rgba(127, 80, 179, 0.4);
-  }
+	.glow-purple {
+		box-shadow: 0 0 20px -3px rgba(127, 80, 179, 0.4);
+	}
 
-  /* Norse Gradients */
-  .bg-gradient-norse {
-    background: linear-gradient(135deg, #0c1221 0%, #1a1040 50%, #0c1221 100%);
-  }
+	/* Norse Gradients */
+	.bg-gradient-norse {
+		background: linear-gradient(135deg, #0c1221 0%, #1a1040 50%, #0c1221 100%);
+	}
 
-  .bg-gradient-gold {
-    background: linear-gradient(135deg, #d4b857 0%, #f5e18a 50%, #d4b857 100%);
-  }
+	.bg-gradient-gold {
+		background: linear-gradient(135deg, #d4b857 0%, #f5e18a 50%, #d4b857 100%);
+	}
 
-  .bg-gradient-mystic {
-    background: linear-gradient(135deg, #7f50b3 0%, #5579b3 100%);
-  }
+	.bg-gradient-mystic {
+		background: linear-gradient(135deg, #7f50b3 0%, #5579b3 100%);
+	}
 
-  .bg-gradient-card {
-    background: linear-gradient(180deg, #151c2e 0%, #0c1221 100%);
-  }
+	.bg-gradient-card {
+		background: linear-gradient(180deg, #151c2e 0%, #0c1221 100%);
+	}
 
-  /* Core Animations */
-  @keyframes twinkle {
-    0%,
-    100% {
-      opacity: 1;
-      transform: scale(1);
-    }
-    50% {
-      opacity: 0.3;
-      transform: scale(0.8);
-    }
-  }
+	/* Core Animations */
+	@keyframes twinkle {
+		0%,
+		100% {
+			opacity: 1;
+			transform: scale(1);
+		}
+		50% {
+			opacity: 0.3;
+			transform: scale(0.8);
+		}
+	}
 
-  @keyframes blink {
-    0%,
-    100% {
-      border-color: transparent;
-    }
-    50% {
-      border-color: var(--primary);
-    }
-  }
+	@keyframes blink {
+		0%,
+		100% {
+			border-color: transparent;
+		}
+		50% {
+			border-color: var(--primary);
+		}
+	}
 
-  .animate-twinkle {
-    animation: twinkle 3s ease-in-out infinite;
-  }
+	.animate-twinkle {
+		animation: twinkle 3s ease-in-out infinite;
+	}
 
-  .animate-card-flip {
-    transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    transform-style: preserve-3d;
-  }
+	.animate-card-flip {
+		transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+		transform-style: preserve-3d;
+	}
 
-  .animate-typewriter {
-    border-right: 2px solid hsl(var(--primary));
-    animation: blink 1s step-end infinite;
-  }
+	.animate-typewriter {
+		border-right: 2px solid hsl(var(--primary));
+		animation: blink 1s step-end infinite;
+	}
 }

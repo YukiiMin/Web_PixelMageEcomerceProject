@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌐 PixelMage — Frontend (Next.js Monolith)
 
-## Getting Started
+Dự án Frontend cho hệ sinh thái **PixelMage**, được xây dựng theo kiến trúc **Next.js Monolith** quản lý toàn bộ trải nghiệm từ Khách hàng, Nhân viên (Staff), đến Quản trị viên (Admin) trong một repository duy nhất. Phong cách thiết kế: **Norse Mythology Dark Theme** (Huyền bí Bắc Âu).
 
-First, run the development server:
+---
+
+## 🏗️ Architecture & Tech Stack
+
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router, Turbopack)
+- **Styling:** [TailwindCSS v4](https://tailwindcss.com/) + [shadcn/ui](https://ui.shadcn.com/)
+- **State Management:** [Zustand](https://zustand-demo.pmnd.rs/) (Client) & [TanStack Query v5](https://tanstack.com/query) (Server)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Lint/Format:** [Biome](https://biomejs.dev/)
+- **Package Manager:** `pnpm`
+
+### 📂 Route Groups Architecture
+
+- `/(customer)`: Public routes (`/`, `/marketplace`, `/tarot`, `/my-cards`). SEO optimized, focus vào trải nghiệm người dùng, kính mờ (Glassmorphism).
+- `/(internal)`: Protected routes (`/admin`, `/staff`). Tối ưu hoá cho hiệu suất quản lý, bảng biểu (Data Table), giới hạn phân quyền.
+- `/api`: Next.js Proxy Routes chuyển tiếp yêu cầu tới Backend `localhost:8080`. Không lộ URL BE ra Client.
+
+---
+
+## 🔮 Core Features & Progress
+
+Dựa trên **Phase 1 Requirements (Ver 2)**:
+
+- [x] **Foundation Setup:** Init project, Design System (Deep Space Navy + Celestial Gold), Reusable components.
+- [x] **Authentication & Role Gating:** Login với JWT/Cookie, phân quyền truy cập theo Roles qua Next.js Middleware.
+- [x] **Tarot Reading (Chế độ Hybrid):**
+  - Hỗ trợ EXPLORE mode và YOUR_DECK mode.
+  - Session Flow 5 giai đoạn 1 màn hình: Xào bài -> Chọn bài -> Lật (3D CSS) -> Tích hợp AI -> Hoàn tất.
+- [ ] **NFC Manufacturing & Scan Flow:** Staff bind thẻ NFC, Khách quét NFC bằng app Mobile -> hiển thị trên Web.
+- [ ] **Collection System:** Album thẻ, tiến trình sưu tập, Pack Reservation (STOCKED → RESERVED → SOLD).
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- [pnpm](https://pnpm.io/) (Khuyên dùng cho Turbopack)
+
+### Installation
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Cài đặt dependencies
+pnpm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Chạy server local (Port 3000)
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Server sẽ chạy tại [http://localhost:3000](http://localhost:3000).
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🔌 Backend Integration
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Frontend được cấu hình để proxy mọi yêu cầu `/api/*` tới Backend Monolith Spring Boot:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Default BE URL:** `http://localhost:8080`
+- **Auth Token:** Được lưu trữ bảo mật trong HTTP-Only style cookie `pm_token`.
+- **Response Format:** Bọc trong interface `ResponseBase<T>`.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## ⚠️ Development Rules
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **KHÔNG** dùng `npm` hoặc `yarn`. Chỉ dùng `pnpm`.
+2. **Linting:** Chạy `npx biome check . --write` trước khi commit. Biome sẽ xử lý CSS lỗi thời và auto-format code.
+3. **Commit Convention:** `type(scope): message` (v.i: `feat(fe): integrate tarot draw api`).
+4. **Git Branch:** Toàn bộ công việc đẩy lên nhánh `MinhHT`. Tương tác qua PR trên remote.
+
+---
+
+## 🛠️ Maintainers
+
+- **User:** MinhHT
+- **AI Agent:** Antigravity (Google DeepMind)
